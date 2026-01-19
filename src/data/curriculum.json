@@ -1,0 +1,454 @@
+{
+    "months": [
+        {
+            "id": 1,
+            "title": "Month 1: Foundation (Python & Excel Basics)",
+            "weeks": [
+                {
+                    "id": 1,
+                    "title": "Week 1: Python Basics & Excel UI",
+                    "days": [
+                        {
+                            "day": 1,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Introduction to Python, Installation (Anaconda/VS Code), Your First Program",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Aptitude",
+                                    "concept": "Number Systems - Classification of numbers",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 2,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Variables & Data Types (Integers, Floats, Strings, Booleans)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "Excel Interface, Ribbons, Quick Access Toolbar, Saving workbooks",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 3,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Basic Operators (Arithmetic, Relational, Logical, Assignment)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Aptitude",
+                                    "concept": "Number Systems - Divisibility Rules",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 4,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Type Casting & User Input (input() function)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "Data Entry, Formatting cells (Font, Alignment, Number formats)",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 5,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "String Manipulation (Indexing, Slicing, Basic methods like lower, upper, strip)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Aptitude",
+                                    "concept": "Number Systems - Unit Digit Calculation",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 6,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Practice: Build a simple Calculator and a string formatter",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "Basic Math Functions (SUM, AVERAGE, MIN, MAX, COUNT)",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 7,
+                            "topics": [
+                                {
+                                    "subject": "Review",
+                                    "concept": "Weekly Review & Rest",
+                                    "completed": false
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": 2,
+                    "title": "Week 2: Control Flow & Excel Formulas",
+                    "days": [
+                        {
+                            "day": 8,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Conditional Statements (if, elif, else)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "Absolute vs Relative Referencing ($ symbol)",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 9,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Loops: for loops (range function, iterating strings)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Aptitude",
+                                    "concept": "HCF and LCM Basics",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 10,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Loops: while loops, break, continue, pass",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "Text Functions (LEFT, RIGHT, MID, CONCAT, TRIM, LEN)",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 11,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Lists (Creation, Indexing, Slicing, Appending, Removing)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Aptitude",
+                                    "concept": "HCF and LCM Word Problems",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 12,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "List Methods & List Comprehension Basics",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "Logical Functions (IF, AND, OR, NOT)",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 13,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Tuples (Immutability, Unpacking) & Sets (Unique elements)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "Nested IF functions",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 14,
+                            "topics": [
+                                {
+                                    "subject": "Review",
+                                    "concept": "Weekly Review: Solve 5 basic Python coding problems (e.g. Factorial, Fibonacci)",
+                                    "completed": false
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": 3,
+                    "title": "Week 3: Dictionaries, Functions & Excel Lookups",
+                    "days": [
+                        {
+                            "day": 15,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Dictionaries (Key-Value pairs, Accessing, Modifying, Methods)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Aptitude",
+                                    "concept": "Averages (Mean) - Basics",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 16,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Functions (def, parameters, return, default arguments)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "VLOOKUP (Exact Match)",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 17,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Functions (Args, Kwargs, Scope - Local vs Global)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Aptitude",
+                                    "concept": "Averages - Weighted Average",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 18,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Modules & Libraries (Importing math, random, datetime)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "HLOOKUP & XLOOKUP (Intro)",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 19,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "File Handling (Reading and Writing text files)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "Error Handling in Excel (IFERROR)",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 20,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Exception Handling (try, except, finally)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Aptitude",
+                                    "concept": "Averages - Problems on Ages",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 21,
+                            "topics": [
+                                {
+                                    "subject": "Review",
+                                    "concept": "Mini-Project: Simple Contact Book (CLI based using Dictionaries)",
+                                    "completed": false
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": 4,
+                    "title": "Week 4: Advanced Python & Excel Pivot Tables",
+                    "days": [
+                        {
+                            "day": 22,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Object Oriented Programming (OOP) - Classes & Objects",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "Pivot Tables - Creating & Basic summarizing",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 23,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "OOP - Inheritance & Polymorphism",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Aptitude",
+                                    "concept": "Percentages - Basics and Fractions to %",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 24,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Lambda Functions, Map, Filter, Reduce",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "Pivot Tables - Grouping, Slicers, Timelines",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 25,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Introduction to Pandas (Installing, Series vs DataFrame)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Aptitude",
+                                    "concept": "Percentages - Successive Percentage Change",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 26,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Pandas: Reading CSV/Excel files, Head/Tail/Info",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Excel",
+                                    "concept": "Introduction to Charts (Bar, Line, Pie)",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 27,
+                            "topics": [
+                                {
+                                    "subject": "Python",
+                                    "concept": "Pandas: Basic Data Selection (loc, iloc)",
+                                    "completed": false
+                                },
+                                {
+                                    "subject": "Aptitude",
+                                    "concept": "Percentages - Consumption/Expenditure Problems",
+                                    "completed": false
+                                }
+                            ]
+                        },
+                        {
+                            "day": 28,
+                            "topics": [
+                                {
+                                    "subject": "Review",
+                                    "concept": "Month 1 Review: Solve a comprehensive problem set encompassing all topics.",
+                                    "completed": false
+                                }
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "title": "Month 2: Data Analysis & SQL Basics",
+            "weeks": []
+        },
+        {
+            "id": 3,
+            "title": "Month 3: Advanced SQL & Data Visualization",
+            "weeks": []
+        },
+        {
+            "id": 4,
+            "title": "Month 4: Probability, Statistics & Advanced Excellence",
+            "weeks": []
+        },
+        {
+            "id": 5,
+            "title": "Month 5: Projects, Dashboarding & Job Prep",
+            "weeks": []
+        }
+    ]
+}
